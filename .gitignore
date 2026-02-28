@@ -1,0 +1,9 @@
+# plugin & runtime
+plugin/
+lazy-lock.json
+
+# OS noise
+.DS_Store
+
+# local stuff
+*.log
