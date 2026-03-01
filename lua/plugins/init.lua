@@ -32,6 +32,10 @@ return {
     build = "cd app && yarn install --frozen-lockfile",
     config = function()
       vim.g.mkdp_filetypes = { "markdown" }
+      vim.g.mkdp_echo_preview_url = 1        -- Tampilkan URL di command line
+      vim.g.mkdp_open_to_the_world = 1       -- Izinkan akses dari luar localhost
+      vim.g.mkdp_browser = ""                -- Browser kosong
+      vim.g.mkdp_browserfunc = ""            -- Disable auto-open browser
     end,
   },
 }
